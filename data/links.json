@@ -1,0 +1,109 @@
+{
+  "_comment": "Link ruangan & handover. Struktur: KONRU (1 link spesial) → 2 group (Gedung Lama, Gedung Baru). Urutan Gedung Baru: IGD, Amarilis, CVCU, KABER, SERUNI, PERINA, Edelweis A, Orchid, HCU, ICU. IGD, Edelweis A, & VIP locked (no link). Orchid unlocked.",
+
+  "konruDoc": [
+    {
+      "id": "konru",
+      "judul": "KONRU",
+      "keterangan": "Kontrol Ruangan",
+      "url": "https://docs.google.com/document/d/1YGCyaBwvP2UeIk0Tns66l9umPfbxqJywxJv-95F0-qU/edit?usp=sharing"
+    }
+  ],
+
+  "gedung": [
+    {
+      "nama": "Gedung Lama",
+      "ruangan": [
+        {
+          "id": "krisan",
+          "judul": "Krisan",
+          "keterangan": "Spreadsheet pasien Krisan",
+          "url": "https://docs.google.com/spreadsheets/d/1sCe9itX5QjA4FZPeX08Fu5F6m0mWwhSEuUHiYHLJn5A/edit?usp=drivesdk"
+        },
+        {
+          "id": "teratai",
+          "judul": "Teratai",
+          "keterangan": "Spreadsheet pasien Teratai",
+          "url": "https://docs.google.com/spreadsheets/d/1CgaxzgW1MCpkRIDesx5f_IJil8tqEaMVFsfJnMimMiA/edit?usp=drivesdk"
+        },
+        {
+          "id": "mawar",
+          "judul": "Mawar",
+          "keterangan": "Spreadsheet pasien Mawar",
+          "url": "https://docs.google.com/spreadsheets/d/1TXVgltEGoL-JKjJJ7lQn-A_bwmxl_-ny_EwDvAqZKgo/edit?usp=sharing"
+        }
+      ]
+    },
+    {
+      "nama": "Gedung Baru",
+      "ruangan": [
+        {
+          "id": "igd",
+          "judul": "IGD",
+          "keterangan": "Belum ada link",
+          "locked": true
+        },
+        {
+          "id": "amarilis",
+          "judul": "Amarilis",
+          "keterangan": "Spreadsheet pasien Amarilis",
+          "url": "https://docs.google.com/spreadsheets/d/1zhBiBXm2Sa7EMCrkAG4wm1z2YYcRY9YJ3ht4riLaGXk/edit?gid=1295382239#gid=1295382239"
+        },
+        {
+          "id": "cvcu",
+          "judul": "CVCU",
+          "keterangan": "Spreadsheet pasien CVCU",
+          "url": "https://docs.google.com/spreadsheets/d/1eUUmzbsUB9-DNrtPzO7Ua5WOJbL9kGonrZvSr6R-KPo/edit?gid=1307285752#gid=1307285752"
+        },
+        {
+          "id": "kaber",
+          "judul": "KABER",
+          "keterangan": "Spreadsheet pasien Kaber",
+          "url": "https://docs.google.com/spreadsheets/d/1elgONoT6lEi3WkfISkM5-Ca2eEJMRU10nSTNcdaMLlE/edit?usp=sharing"
+        },
+        {
+          "id": "seruni",
+          "judul": "SERUNI",
+          "keterangan": "Spreadsheet pasien Seruni",
+          "url": "https://docs.google.com/spreadsheets/d/1B5QxnAxp_VfbQOelP6hR_-bM7suSpDQCNYPfc6YIncA/edit?gid=969324664#gid=969324664"
+        },
+        {
+          "id": "perina",
+          "judul": "PERINA",
+          "keterangan": "Spreadsheet pasien Perina",
+          "url": "https://docs.google.com/spreadsheets/d/1Cnco3N3y-TcmSVxGBpnjNjXiwJ_UZ6cgo0DnG7ZFfaw/edit?pli=1&gid=111509385#gid=111509385"
+        },
+        {
+          "id": "edelweis-a",
+          "judul": "Edelweis A",
+          "keterangan": "Belum ada link",
+          "locked": true
+        },
+        {
+          "id": "orchid",
+          "judul": "Orchid",
+          "keterangan": "Spreadsheet pasien Orchid",
+          "url": "https://docs.google.com/spreadsheets/d/10_J5vDLqEPu2-6QY7LNxGlj_gcmtbf50dQysGTRcL9U/edit?usp=sharing"
+        },
+        {
+          "id": "hcu",
+          "judul": "HCU",
+          "keterangan": "Spreadsheet pasien HCU",
+          "url": "https://docs.google.com/spreadsheets/d/1kdkBLJC3hzMqDpV-o34Ps1LpMI6idIMDY6eW2yxbBac/edit?gid=1630830230#gid=1630830230"
+        },
+        {
+          "id": "icu",
+          "judul": "ICU",
+          "keterangan": "Spreadsheet pasien ICU",
+          "url": "https://docs.google.com/spreadsheets/d/1A4g5dbfqi_zOdVqarZgYY1HIG1uYbRvdy6MiBBHreuY/edit?gid=2082776829#gid=2082776829"
+        },
+        {
+          "id": "vip",
+          "judul": "VIP / Karsa Integrated Pavilion (KIP)",
+          "keterangan": "Belum ada link",
+          "locked": true
+        }
+      ]
+    }
+  ]
+}

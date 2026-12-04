@@ -1,0 +1,173 @@
+{
+  "_comment": "Format chat per DPJP. Placeholder di teks diganti otomatis saat disalin (tab Format Chat): xxxx = nama lengkap, xxx = nama panggilan, xx/xx/xxxx = tanggal hari ini. Edit file ini untuk mengubah template.",
+  "dokter": [
+    {
+      "id": "zain",
+      "nama": "dr. Zain, Sp.PD",
+      "templates": [
+        {
+          "id": "zain-amarilis-dan-cvcu-pagi-fu",
+          "waktu": "Pagi FU",
+          "judul": "Amarilis dan CVCU",
+          "teks": "Assalamualaikum Wr. Wb\nSelamat pagi dr. Zain, Sp.PD. Mohon maaf mengganggu waktunya dokter 🙏🏻\n\nPerkenalkan dokter, saya xxxx (xxx) koas IPD mohon izin mengirimkan follow up harian pasien ruang Amarilis dan CVCU per tanggal xx/xx/xxxx sebagai berikut:\n\nTotal Pasien: 0 Pasien\n\n=====================\n📌 *Amarilis  (0 PASIEN)*\n=====================\n\n=====================\n📌 *CVCU (0 PASIEN)*\n=====================\n\nBerikut untuk foto CPPT sebagaimana terlampir di bawah ini dokter. Mohon maaf apabila terdapat kesalahan 🙏🏻\nTerimakasih banyak dokter 🙏🏻"
+        },
+        {
+          "id": "zain-amarilis-dan-cvcu-siang-ku",
+          "waktu": "Siang KU",
+          "judul": "Amarilis dan CVCU",
+          "teks": "Assalamualaikum Wr. Wb\nSelamat siang dr. Zain, Sp.PD. Mohon maaf mengganggu waktunya dokter 🙏🏻\n\nPerkenalkan dokter, saya xxxx (xxx) koas IPD mohon izin mengirimkan follow up pasien ruang Amarilis dan CVCU per tanggal xx/xx/xxxx sebagai berikut:\n\nTotal Pasien: 0 Pasien\n\n=====================\n📌 *Amarilis  (0 PASIEN)*\n=====================\n\n=====================\n📌 *CVCU (0 PASIEN)*\n=====================\n\nTerimakasih banyak dokter 🙏🏻"
+        },
+        {
+          "id": "zain-edelweis-orchid-hcu-dan-icu-pagi-fu",
+          "waktu": "Pagi FU",
+          "judul": "Edelweis, Orchid, HCU dan ICU",
+          "teks": "Assalamualaikum Wr. Wb\nSelamat pagi dr. Zain, Sp.PD. Mohon maaf mengganggu waktunya dokter 🙏🏻\n\nPerkenalkan dokter, saya xxxx (xxx) koas IPD mohon izin mengirimkan follow up harian pasien ruang Edelweis, Orchid, HCU dan ICU per tanggal xx/xx/xxxx sebagai berikut:\n\nTotal Pasien: 0 Pasien\n\n=====================\n📌 *Edelweis  (0 PASIEN)*\n=====================\n\n=====================\n📌 *Orchid (0 PASIEN)*\n=====================\n\n=====================\n📌 *HCU (0 PASIEN)*\n=====================\n\n=====================\n📌 *ICU (0 PASIEN)*\n=====================\n\nBerikut untuk foto CPPT sebagaimana terlampir di bawah ini dokter. Mohon maaf apabila terdapat kesalahan 🙏🏻\nTerimakasih banyak dokter 🙏🏻"
+        },
+        {
+          "id": "zain-edelweis-orchid-hcu-dan-icu-siang-ku",
+          "waktu": "Siang KU",
+          "judul": "Edelweis, Orchid, HCU dan ICU",
+          "teks": "Assalamualaikum Wr. Wb\nSelamat siang dr. Zain, Sp.PD. Mohon maaf mengganggu waktunya dokter 🙏🏻\n\nPerkenalkan dokter, saya xxxx (xxx) koas IPD mohon izin mengirimkan follow up harian pasien ruang Edelweis, Orchid, HCU dan ICU per tanggal xx/xx/xxxx sebagai berikut:\n\nTotal Pasien: 0 Pasien\n\n=====================\n📌 *Edelweis  (0 PASIEN)*\n=====================\n\n=====================\n📌 *Orchid (0 PASIEN)*\n=====================\n\n=====================\n📌 *HCU (0 PASIEN)*\n=====================\n\n=====================\n📌 *ICU (0 PASIEN)*\n=====================\n\nTerimakasih banyak dokter 🙏🏻"
+        },
+        {
+          "id": "zain-gedlam-krisan-mawar-dan-teratai-pagi-fu",
+          "waktu": "Pagi FU",
+          "judul": "GEDLAM (Krisan, Mawar, dan Teratai)",
+          "teks": "Assalamualaikum Wr. Wb\nSelamat pagi dr. Zain, Sp.PD. Mohon maaf mengganggu waktunya dokter 🙏🏻\n\nPerkenalkan dokter, saya xxxx (xxx) koas IPD mohon izin mengirimkan follow up harian pasien ruang Krisan, Mawar, dan Teratai per tanggal xx/xx/xxxx sebagai berikut:\n\nTotal Pasien: 0 Pasien\n\n=====================\n📌 *Krisan  (0 PASIEN)*\n=====================\n\n=====================\n📌 *Mawar (0 PASIEN)*\n=====================\n\n=====================\n📌 *Teratai (0 PASIEN)*\n=====================\n\nBerikut untuk foto CPPT sebagaimana terlampir di bawah ini dokter. Mohon maaf apabila terdapat kesalahan 🙏🏻\nTerimakasih banyak dokter 🙏🏻"
+        },
+        {
+          "id": "zain-gedlam-krisan-mawar-dan-teratai-siang-ku",
+          "waktu": "Siang KU",
+          "judul": "GEDLAM (Krisan, Mawar, dan Teratai)",
+          "teks": "Assalamualaikum Wr. Wb\nSelamat siang dr. Zain, Sp.PD. Mohon maaf mengganggu waktunya dokter 🙏🏻\n\nPerkenalkan dokter, saya xxxx (xxx) koas IPD mohon izin mengirimkan follow up harian pasien ruang Krisan, Mawar, dan Teratai per tanggal xx/xx/xxxx sebagai berikut:\n\nTotal Pasien: 0 Pasien\n\n=====================\n📌 *Krisan  (0 PASIEN)*\n=====================\n\n=====================\n📌 *Mawar (0 PASIEN)*\n=====================\n\n=====================\n📌 *Teratai (0 PASIEN)*\n=====================\n\nTerimakasih banyak dokter 🙏🏻"
+        }
+      ]
+    },
+    {
+      "id": "astri",
+      "nama": "dr. Astri, Sp.PD",
+      "templates": [
+        {
+          "id": "astri-amarilis-dan-cvcu-pagi-fu",
+          "waktu": "Pagi FU",
+          "judul": "Amarilis dan CVCU",
+          "teks": "Assalamualaikum Wr. Wb\nSelamat pagi dr. Astri, Sp.PD. Mohon maaf mengganggu waktunya dokter 🙏🏻\n\nPerkenalkan dokter, saya xxxx (xxx) koas IPD mohon izin mengirimkan follow up harian pasien ruang Amarilis dan CVCU per tanggal xx/xx/xxxx sebagai berikut:\n\nTotal Pasien: 0 Pasien\n\n=====================\n📌 *Amarilis  (0 PASIEN)*\n=====================\n\n=====================\n📌 *CVCU (0 PASIEN)*\n=====================\n\nBerikut untuk foto CPPT sebagaimana terlampir di bawah ini dokter. Mohon maaf apabila terdapat kesalahan 🙏🏻\nTerimakasih banyak dokter 🙏🏻"
+        },
+        {
+          "id": "astri-amarilis-dan-cvcu-siang-ku",
+          "waktu": "Siang KU",
+          "judul": "Amarilis dan CVCU",
+          "teks": "Assalamualaikum Wr. Wb\nSelamat siang dr. Astri, Sp.PD. Mohon maaf mengganggu waktunya dokter 🙏🏻\n\nPerkenalkan dokter, saya xxxx (xxx) koas IPD mohon izin mengirimkan follow up pasien ruang Amarilis dan CVCU per tanggal xx/xx/xxxx sebagai berikut:\n\nTotal Pasien: 0 Pasien\n\n=====================\n📌 *Amarilis  (0 PASIEN)*\n=====================\n\n=====================\n📌 *CVCU (0 PASIEN)*\n=====================\n\nTerimakasih banyak dokter 🙏🏻"
+        },
+        {
+          "id": "astri-edelweis-orchid-hcu-dan-icu-pagi-fu",
+          "waktu": "Pagi FU",
+          "judul": "Edelweis, Orchid, HCU dan ICU",
+          "teks": "Assalamualaikum Wr. Wb\nSelamat pagi dr. Astri, Sp.PD. Mohon maaf mengganggu waktunya dokter 🙏🏻\n\nPerkenalkan dokter, saya xxxx (xxx) koas IPD mohon izin mengirimkan follow up harian pasien ruang Edelweis, Orchid, HCU dan ICU per tanggal xx/xx/xxxx sebagai berikut:\n\nTotal Pasien: 0 Pasien\n\n=====================\n📌 *Edelweis  (0 PASIEN)*\n=====================\n\n=====================\n📌 *Orchid (0 PASIEN)*\n=====================\n\n=====================\n📌 *HCU (0 PASIEN)*\n=====================\n\n=====================\n📌 *ICU (0 PASIEN)*\n=====================\n\nBerikut untuk foto CPPT sebagaimana terlampir di bawah ini dokter. Mohon maaf apabila terdapat kesalahan 🙏🏻\nTerimakasih banyak dokter 🙏🏻"
+        },
+        {
+          "id": "astri-edelweis-orchid-hcu-dan-icu-siang-ku",
+          "waktu": "Siang KU",
+          "judul": "Edelweis, Orchid, HCU dan ICU",
+          "teks": "Assalamualaikum Wr. Wb\nSelamat siang dr. Astri, Sp.PD. Mohon maaf mengganggu waktunya dokter 🙏🏻\n\nPerkenalkan dokter, saya xxxx (xxx) koas IPD mohon izin mengirimkan follow up harian pasien ruang Edelweis, Orchid, HCU dan ICU per tanggal xx/xx/xxxx sebagai berikut:\n\nTotal Pasien: 0 Pasien\n\n=====================\n📌 *Edelweis  (0 PASIEN)*\n=====================\n\n=====================\n📌 *Orchid (0 PASIEN)*\n=====================\n\n=====================\n📌 *HCU (0 PASIEN)*\n=====================\n\n=====================\n📌 *ICU (0 PASIEN)*\n=====================\n\nTerimakasih banyak dokter 🙏🏻"
+        },
+        {
+          "id": "astri-gedlam-krisan-mawar-dan-teratai-pagi-fu",
+          "waktu": "Pagi FU",
+          "judul": "GEDLAM (Krisan, Mawar, dan Teratai)",
+          "teks": "Assalamualaikum Wr. Wb\nSelamat pagi dr. Astri, Sp.PD. Mohon maaf mengganggu waktunya dokter 🙏🏻\n\nPerkenalkan dokter, saya xxxx (xxx) koas IPD mohon izin mengirimkan follow up harian pasien ruang Krisan, Mawar, dan Teratai per tanggal xx/xx/xxxx sebagai berikut:\n\nTotal Pasien: 0 Pasien\n\n=====================\n📌 *Krisan  (0 PASIEN)*\n=====================\n\n=====================\n📌 *Mawar (0 PASIEN)*\n=====================\n\n=====================\n📌 *Teratai (0 PASIEN)*\n=====================\n\nBerikut untuk foto CPPT sebagaimana terlampir di bawah ini dokter. Mohon maaf apabila terdapat kesalahan 🙏🏻\nTerimakasih banyak dokter 🙏🏻"
+        },
+        {
+          "id": "astri-gedlam-krisan-mawar-dan-teratai-siang-ku",
+          "waktu": "Siang KU",
+          "judul": "GEDLAM (Krisan, Mawar, dan Teratai)",
+          "teks": "Assalamualaikum Wr. Wb\nSelamat siang dr. Astri, Sp.PD. Mohon maaf mengganggu waktunya dokter 🙏🏻\n\nPerkenalkan dokter, saya xxxx (xxx) koas IPD mohon izin mengirimkan follow up harian pasien ruang Krisan, Mawar, dan Teratai per tanggal xx/xx/xxxx sebagai berikut:\n\nTotal Pasien: 0 Pasien\n\n=====================\n📌 *Krisan  (0 PASIEN)*\n=====================\n\n=====================\n📌 *Mawar (0 PASIEN)*\n=====================\n\n=====================\n📌 *Teratai (0 PASIEN)*\n=====================\n\nTerimakasih banyak dokter 🙏🏻"
+        }
+      ]
+    },
+    {
+      "id": "anggaru",
+      "nama": "dr. Anggaru, Sp.PD",
+      "templates": [
+        {
+          "id": "anggaru-amarilis-dan-cvcu-pagi-fu",
+          "waktu": "Pagi FU",
+          "judul": "Amarilis dan CVCU",
+          "teks": "Selamat pagi dr. Anggaru, Sp.PD. Mohon maaf mengganggu waktunya dokter 🙏🏻\n\nPerkenalkan dokter, saya xxxx (xxx) koas IPD mohon izin mengirimkan follow up harian pasien ruang Amarilis dan CVCU per tanggal xx/xx/xxxx sebagai berikut:\n\nTotal Pasien: 0 Pasien\n\n=====================\n📌 *Amarilis  (0 PASIEN)*\n=====================\n\n=====================\n📌 *CVCU (0 PASIEN)*\n=====================\n\nBerikut untuk foto CPPT sebagaimana terlampir di bawah ini dokter. Mohon maaf apabila terdapat kesalahan 🙏🏻\nTerimakasih banyak dokter 🙏🏻"
+        },
+        {
+          "id": "anggaru-amarilis-dan-cvcu-siang-ku",
+          "waktu": "Siang KU",
+          "judul": "Amarilis dan CVCU",
+          "teks": "Selamat siang dr. Anggaru, Sp.PD. Mohon maaf mengganggu waktunya dokter 🙏🏻\n\nPerkenalkan dokter, saya xxxx (xxx) koas IPD mohon izin mengirimkan follow up pasien ruang Amarilis dan CVCU per tanggal xx/xx/xxxx sebagai berikut:\n\nTotal Pasien: 0 Pasien\n\n=====================\n📌 *Amarilis  (0 PASIEN)*\n=====================\n\n=====================\n📌 *CVCU (0 PASIEN)*\n=====================\n\nTerimakasih banyak dokter 🙏🏻"
+        },
+        {
+          "id": "anggaru-edelweis-orchid-hcu-dan-icu-pagi-fu",
+          "waktu": "Pagi FU",
+          "judul": "Edelweis, Orchid, HCU dan ICU",
+          "teks": "Selamat pagi dr. Anggaru, Sp.PD. Mohon maaf mengganggu waktunya dokter 🙏🏻\n\nPerkenalkan dokter, saya xxxx (xxx) koas IPD mohon izin mengirimkan follow up harian pasien ruang Edelweis, Orchid, HCU dan ICU per tanggal xx/xx/xxxx sebagai berikut:\n\nTotal Pasien: 0 Pasien\n\n=====================\n📌 *Edelweis  (0 PASIEN)*\n=====================\n\n=====================\n📌 *Orchid (0 PASIEN)*\n=====================\n\n=====================\n📌 *HCU (0 PASIEN)*\n=====================\n\n=====================\n📌 *ICU (0 PASIEN)*\n=====================\n\nBerikut untuk foto CPPT sebagaimana terlampir di bawah ini dokter. Mohon maaf apabila terdapat kesalahan 🙏🏻\nTerimakasih banyak dokter 🙏🏻"
+        },
+        {
+          "id": "anggaru-edelweis-orchid-hcu-dan-icu-siang-ku",
+          "waktu": "Siang KU",
+          "judul": "Edelweis, Orchid, HCU dan ICU",
+          "teks": "Selamat siang dr. Anggaru, Sp.PD. Mohon maaf mengganggu waktunya dokter 🙏🏻\n\nPerkenalkan dokter, saya xxxx (xxx) koas IPD mohon izin mengirimkan follow up harian pasien ruang Edelweis, Orchid, HCU dan ICU per tanggal xx/xx/xxxx sebagai berikut:\n\nTotal Pasien: 0 Pasien\n\n=====================\n📌 *Edelweis  (0 PASIEN)*\n=====================\n\n=====================\n📌 *Orchid (0 PASIEN)*\n=====================\n\n=====================\n📌 *HCU (0 PASIEN)*\n=====================\n\n=====================\n📌 *ICU (0 PASIEN)*\n=====================\n\nTerimakasih banyak dokter 🙏🏻"
+        },
+        {
+          "id": "anggaru-gedlam-krisan-mawar-dan-teratai-pagi-fu",
+          "waktu": "Pagi FU",
+          "judul": "GEDLAM (Krisan, Mawar, dan Teratai)",
+          "teks": "Selamat pagi dr. Anggaru, Sp.PD. Mohon maaf mengganggu waktunya dokter 🙏🏻\n\nPerkenalkan dokter, saya xxxx (xxx) koas IPD mohon izin mengirimkan follow up harian pasien ruang Krisan, Mawar, dan Teratai per tanggal xx/xx/xxxx sebagai berikut:\n\nTotal Pasien: 0 Pasien\n\n=====================\n📌 *Krisan  (0 PASIEN)*\n=====================\n\n=====================\n📌 *Mawar (0 PASIEN)*\n=====================\n\n=====================\n📌 *Teratai (0 PASIEN)*\n=====================\n\nBerikut untuk foto CPPT sebagaimana terlampir di bawah ini dokter. Mohon maaf apabila terdapat kesalahan 🙏🏻\nTerimakasih banyak dokter 🙏🏻"
+        },
+        {
+          "id": "anggaru-gedlam-krisan-mawar-dan-teratai-siang-ku",
+          "waktu": "Siang KU",
+          "judul": "GEDLAM (Krisan, Mawar, dan Teratai)",
+          "teks": "Selamat siang dr. Anggaru, Sp.PD. Mohon maaf mengganggu waktunya dokter 🙏🏻\n\nPerkenalkan dokter, saya xxxx (xxx) koas IPD mohon izin mengirimkan follow up harian pasien ruang Krisan, Mawar, dan Teratai per tanggal xx/xx/xxxx sebagai berikut:\n\nTotal Pasien: 0 Pasien\n\n=====================\n📌 *Krisan  (0 PASIEN)*\n=====================\n\n=====================\n📌 *Mawar (0 PASIEN)*\n=====================\n\n=====================\n📌 *Teratai (0 PASIEN)*\n=====================\n\nTerimakasih banyak dokter 🙏🏻"
+        }
+      ]
+    },
+    {
+      "id": "abdur",
+      "nama": "dr. Abdur, Sp.PD",
+      "templates": [
+        {
+          "id": "abdur-semua-ruangan-pagi-fu",
+          "waktu": "Pagi FU",
+          "judul": "Semua Ruangan",
+          "teks": "Assalamualaikum Wr. Wb\nSelamat pagi dr. Abdur, Sp.PD. Mohon maaf mengganggu waktunya dokter 🙏🏻\n\nPerkenalkan dokter, saya xxxx (xxx) koas IPD mohon izin mengirimkan follow up pagi dan list pasien per tanggal xx/xx/xxxx sebagai berikut:\n\nTOTAL PASIEN : 0 PASIEN\n\n======================\n📍KRISAN (0 PASIEN)\n======================\n\n======================\n📍MAWAR (0 PASIEN)\n======================\n\n======================\n📍TERATAI (0 PASIEN)\n======================\n\n======================\n📍IGD (0 PASIEN)\n======================\n\n======================\n📍AMARILIS (0 PASIEN)\n======================\n\n======================\n📍CVCU (0 PASIEN)\n======================\n\n======================\n📍MATAHARI (0 PASIEN)\n======================\n\n======================\n📍SERUNI (0 PASIEN)\n======================\n\n======================\n📍EDELWEIS (0 PASIEN)\n======================\n\n======================\n📍ORCHID (0 PASIEN)\n======================\n\n======================\n📍HCU (0 PASIEN)\n======================\n\n======================\n📍ICU (0 PASIEN)\n======================\n\n======================\n📍VIP dan VVIP (0 PASIEN)\n======================\n\nBerikut untuk foto CPPT sebagaimana terlampir di bawah ini dokter. Mohon maaf apabila terdapat kesalahan 🙏🏻\nTerimakasih banyak dokter 🙏🏻"
+        },
+        {
+          "id": "abdur-semua-ruangan-siang-ku",
+          "waktu": "Siang KU",
+          "judul": "Semua Ruangan",
+          "teks": "Assalamualaikum Wr. Wb\nSelamat siang dr. Abdur, Sp.PD. Mohon maaf mengganggu waktunya dokter 🙏🏻\n\nPerkenalkan dokter, saya xxxx (xxx) koas IPD mohon izin mengirimkan follow up siang dan list pasien per tanggal xx/xx/xxxx sebagai berikut:\n\nTOTAL PASIEN : 0 PASIEN\n\n======================\n📍KRISAN (0 PASIEN)\n======================\n\n======================\n📍MAWAR (0 PASIEN)\n======================\n\n======================\n📍TERATAI (0 PASIEN)\n======================\n\n======================\n📍IGD (0 PASIEN)\n======================\n\n======================\n📍AMARILIS (0 PASIEN)\n======================\n\n======================\n📍CVCU (0 PASIEN)\n======================\n\n======================\n📍MATAHARI (0 PASIEN)\n======================\n\n======================\n📍SERUNI (0 PASIEN)\n======================\n\n======================\n📍EDELWEIS (0 PASIEN)\n======================\n\n======================\n📍ORCHID (0 PASIEN)\n======================\n\n======================\n📍HCU (0 PASIEN)\n======================\n\n======================\n📍ICU (0 PASIEN)\n======================\n\n======================\n📍VIP dan VVIP (0 PASIEN)\n======================\n\nMohon maaf apabila terdapat kesalahan 🙏🏻\nTerimakasih banyak dokter 🙏🏻"
+        }
+      ]
+    },
+    {
+      "id": "iwal",
+      "nama": "dr. Iwal, Sp.PD",
+      "templates": [
+        {
+          "id": "iwal-semua-ruangan-list-pasien",
+          "waktu": "List Pasien",
+          "judul": "Semua Ruangan",
+          "teks": "Assalamualaikum Wr. Wb\nSelamat pagi dr. Iwal, Sp.PD. Mohon maaf mengganggu waktunya dokter 🙏🏻\n\nPerkenalkan dokter, saya xxxx (xxx) koas IPD mohon izin mengirimkan list pasien per tanggal xx/xx/xxxx sebagai berikut:\n\nTOTAL PASIEN : 0 PASIEN\n\n======================\n📍KRISAN (0 PASIEN)\n======================\n\n======================\n📍MAWAR (0 PASIEN)\n======================\n\n======================\n📍TERATAI (0 PASIEN)\n======================\n\n======================\n📍IGD (0 PASIEN)\n======================\n\n======================\n📍AMARILIS (0 PASIEN)\n======================\n\n======================\n📍CVCU (0 PASIEN)\n======================\n\n======================\n📍MATAHARI (0 PASIEN)\n======================\n\n======================\n📍SERUNI (0 PASIEN)\n======================\n\n======================\n📍EDELWEIS (0 PASIEN)\n======================\n\n======================\n📍ORCHID (0 PASIEN)\n======================\n\n======================\n📍HCU (0 PASIEN)\n======================\n\n======================\n📍ICU (0 PASIEN)\n======================\n\n======================\n📍VIP dan VVIP (0 PASIEN)\n======================\n\nMohon maaf apabila terdapat kesalahan 🙏🏻\nTerimakasih banyak dokter 🙏🏻"
+        }
+      ]
+    },
+    {
+      "id": "dyah",
+      "nama": "dr. Dyah, Sp.PD",
+      "templates": [
+        {
+          "id": "dyah-semua-ruangan-pagi-fu",
+          "waktu": "Pagi FU",
+          "judul": "Semua Ruangan",
+          "teks": "Assalamualaikum Wr. Wb\nSelamat pagi dr. Dyah, Sp.PD. Mohon maaf mengganggu waktunya dokter 🙏🏻\n\nPerkenalkan dokter, saya xxxx (xxx) koas IPD mohon izin mengirimkan follow up pagi dan list pasien per tanggal xx/xx/xxxx sebagai berikut:\n\nTOTAL PASIEN : 0 PASIEN\n\n======================\n📍KRISAN (0 PASIEN)\n======================\n\n======================\n📍MAWAR (0 PASIEN)\n======================\n\n======================\n📍TERATAI (0 PASIEN)\n======================\n\n======================\n📍IGD (0 PASIEN)\n======================\n\n======================\n📍AMARILIS (0 PASIEN)\n======================\n\n======================\n📍CVCU (0 PASIEN)\n======================\n\n======================\n📍MATAHARI (0 PASIEN)\n======================\n\n======================\n📍SERUNI (0 PASIEN)\n======================\n\n======================\n📍EDELWEIS (0 PASIEN)\n======================\n\n======================\n📍ORCHID (0 PASIEN)\n======================\n\n======================\n📍HCU (0 PASIEN)\n======================\n\n======================\n📍ICU (0 PASIEN)\n======================\n\n======================\n📍VIP dan VVIP (0 PASIEN)\n======================\n\nBerikut untuk foto CPPT sebagaimana terlampir di bawah ini dokter. Mohon maaf apabila terdapat kesalahan 🙏🏻\nTerimakasih banyak dokter 🙏🏻"
+        }
+      ]
+    }
+  ]
+}
